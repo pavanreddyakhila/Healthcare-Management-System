@@ -1,0 +1,14 @@
+<table>
+  <tr>
+    <th>ID</th>
+    <th>Patient</th>
+    <th>Doctor</th>
+    <th>Date</th>
+  </tr>
+  <tr *ngFor="let a of appointments">
+    <td>{{ a.id }}</td>
+    <td>{{ a.patient }}</td>
+    <td>{{ a.doctor }}</td>
+    <td>{{ a.date }}</td>
+  </tr>
+</table>

@@ -1,0 +1,40 @@
+/* src/app/components/patients/patients.component.scss */
+
+/* Table styling for patient list */
+.patients-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.patients-header {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.patients-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.patients-table th,
+.patients-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.patients-table th {
+  background-color: #007bff;
+  color: #fff;
+  font-weight: bold;
+}
+
+.patients-table tr:hover {
+  background-color: #f1f1f1;
+}
